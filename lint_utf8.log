@@ -1,0 +1,25 @@
+﻿
+> ai-finance-coach@1.0.0 lint
+> next lint
+
+npm : Invalid project 
+directory provided, no 
+such directory: C:\User
+s\bhara\OneDrive\Deskto
+p\hackathon\ai-finance-
+coach\lint
+At line:1 char:1
++ npm run lint > 
+lint.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Invalid proje   
+ ct...ance-coach\li    
+nt:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
